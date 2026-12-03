@@ -9,13 +9,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-5H3J8F26');</script>
 <!-- End Google Tag Manager -->
 
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-35KWXBFD9M"></script>
+<script>window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'G-35KWXBFD9M');
+</script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Google Analytics placeholder -->
-    <!-- GA4: Replace MEASUREMENT_ID with actual G-XXXXXXXXXX -->
-    <script async src='https://www.googletagmanager.com/gtag/js?id=MEASUREMENT_ID'></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','MEASUREMENT_ID');</script>
-    <!-- Google Search Console placeholder -->    <title>State Snack Index: Favorite Vending Snack by State | Kande VendTech</title>
+    <title>State Snack Index: Favorite Vending Snack by State | Kande VendTech</title>
 <meta name="description" content="Fritos in Wyoming, Snickers in South Dakota, Cheetos in Nevada. We mapped each state's favorite vending snack using 12 months of Google search data.">
 <link rel="canonical" href="https://kandevendtech.com/blog/state-snack-index/">
 <meta property="og:type" content="article">
@@ -34,18 +39,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="shortcut icon" href="/favicon.ico">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { primary: '#2563eb', secondary: '#1e40af', accent: '#3b82f6', dark: '#1f2937' } } } }</script>
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .gradient-hero { background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%); }
-        .card-shadow { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); }
-        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
-        .transition-all { transition: all 0.3s ease; }
-        .fade-up { opacity: 0; transform: translateY(40px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; } .fade-up.visible { opacity: 1; transform: translateY(0); }
-    </style>
+    <link rel="preload" href="/fonts/saira-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/tokens.css">
+    <link rel="stylesheet" href="/base.css">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/templates.css">
     <!-- State Snack Index page styles, scoped under .snack-index so they never affect the site header/nav/footer -->
     <style>
 
@@ -152,108 +151,94 @@ body.press .pressfoot{display:flex;justify-content:space-between;font-size:14px;
     </style>
     <style>.snack-index *, .snack-index *::before, .snack-index *::after{box-sizing:border-box}.snack-index{margin:0}.snack-index [hidden]{display:none!important}.snack-index img{max-width:100%}</style>
 </head>
-<body class="bg-white text-gray-800">
+<body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5H3J8F26"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-    <nav class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex items-center shrink-0">
-                    <a href="/"><img src="/images/logo.png" alt="Kande VendTech" class="h-28 w-auto" width="400" height="228" loading="eager"></a>
-                </div>
-                <div class="hidden lg:flex items-center space-x-8">
-                    <a href="/" class="text-gray-600 hover:text-primary transition-all">Home</a>
-                    <a href="/services/" class="text-gray-600 hover:text-primary transition-all">Services</a>
-                    <div class="relative group">
-                        <button class="text-gray-600 hover:text-primary transition-all flex items-center gap-1">Vending Machines <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-                        <div class="absolute top-full left-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                            <div class="bg-white rounded-xl shadow-lg border border-gray-100 py-2 min-w-[220px]">
-                                <a href="/combo-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Combo Vending Machines</a>
-                                <a href="/snack-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Snack Vending Machines</a>
-                                <a href="/drink-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Drink Vending Machines</a>
-                                <a href="/coffee-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Coffee Vending Machines</a>
-                                <a href="/meal-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Meal Vending Machines</a>
-                                <a href="/healthy-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Healthy Vending Machines</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="relative group">
-                        <button class="text-gray-600 hover:text-primary transition-all flex items-center gap-1">Industries <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-                        <div class="absolute top-full left-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                            <div class="bg-white rounded-xl shadow-lg border border-gray-100 py-2 min-w-[260px]">
-                                <a href="/apartment-building-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Apartment Buildings</a>
-                                <a href="/hotel-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Hotels &amp; Hospitality</a>
-                                <a href="/office-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Offices &amp; Workplaces</a>
-                                <a href="/hospital-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Hospitals &amp; Healthcare</a>
-                                <a href="/gym-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Gyms &amp; Fitness Centers</a>
-                                <a href="/school-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Schools &amp; Universities</a>
-                                <a href="/workplace-vending-machines/" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary">Warehouses &amp; Industrial</a>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="/about/" class="text-gray-600 hover:text-primary transition-all">About</a>
-                    <a href="/blog/" class="text-gray-600 hover:text-primary transition-all">Blog</a>
-                    <a href="/contact/" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-secondary transition-all">Get Started</a>
-                </div>
-                <div class="lg:hidden">
-                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary">
-                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t">
-            <div class="px-4 py-4 space-y-3">
-                <a href="/" class="block text-gray-600 hover:text-primary">Home</a>
-                <a href="/services/" class="block text-gray-600 hover:text-primary">Services</a>
-                <div>
-                    <button class="mobile-dropdown-btn block w-full text-left text-gray-600 hover:text-primary flex items-center justify-between" onclick="this.nextElementSibling.classList.toggle('hidden')">Vending Machines <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-                    <div class="hidden pl-4 pt-2 space-y-2">
-                        <a href="/combo-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Combo Vending Machines</a>
-                        <a href="/snack-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Snack Vending Machines</a>
-                        <a href="/drink-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Drink Vending Machines</a>
-                        <a href="/coffee-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Coffee Vending Machines</a>
-                        <a href="/meal-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Meal Vending Machines</a>
-                        <a href="/healthy-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Healthy Vending Machines</a>
-                    </div>
-                </div>
-                <div>
-                    <button class="mobile-dropdown-btn block w-full text-left text-gray-600 hover:text-primary flex items-center justify-between" onclick="this.nextElementSibling.classList.toggle('hidden')">Industries <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-                    <div class="hidden pl-4 pt-2 space-y-2">
-                        <a href="/apartment-building-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Apartment Buildings</a>
-                        <a href="/hotel-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Hotels &amp; Hospitality</a>
-                        <a href="/office-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Offices &amp; Workplaces</a>
-                        <a href="/hospital-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Hospitals &amp; Healthcare</a>
-                        <a href="/gym-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Gyms &amp; Fitness Centers</a>
-                        <a href="/school-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Schools &amp; Universities</a>
-                        <a href="/workplace-vending-machines/" class="block text-sm text-gray-500 hover:text-primary">Warehouses &amp; Industrial</a>
-                    </div>
-                </div>
-                <a href="/about/" class="block text-gray-600 hover:text-primary">About</a>
-                <a href="/blog/" class="block text-gray-600 hover:text-primary">Blog</a>
-                <a href="/contact/" class="block bg-primary text-white px-6 py-2 rounded-full text-center">Get Started</a>
-            </div>
-        </div>
-    </nav>
+<a class="skip" href="#main">Skip to content</a>
 
-    <!-- Breadcrumb -->
-    <section class="gradient-hero pt-28 pb-4">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <nav class="text-sm text-gray-500" aria-label="Breadcrumb">
-                <ol class="flex items-center space-x-2">
-                    <li><a href="/" class="hover:text-primary transition-all">Home</a></li>
-                    <li><span class="mx-1">&gt;</span></li>
-                    <li><a href="/blog/" class="hover:text-primary transition-all">Blog</a></li>
-                    <li><span class="mx-1">&gt;</span></li>
-                    <li class="text-gray-800 font-medium">The State Snack Index</li>
-                </ol>
-            </nav>
-        </div>
+<header class="site-head" data-head>
+  <div class="banner">
+    <div class="container">
+      <span>Free placement across the Las Vegas Valley, Henderson and North Las Vegas</span>
+      <a href="tel:7252288822">Call (725) 228-8822</a>
+    </div>
+  </div>
+  <nav class="bar" aria-label="Main">
+    <div class="container">
+      <a class="wordmark" href="/" aria-label="Kande VendTech home"><img src="/images/logo.png" width="400" height="228" alt="Kande VendTech"></a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li>
+          <details data-menu>
+            <summary>Vending machines <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <ul class="menu">
+              <li><a href="/combo-vending-machines/">Combo vending machines</a></li>
+              <li><a href="/snack-vending-machines/">Snack vending machines</a></li>
+              <li><a href="/drink-vending-machines/">Drink vending machines</a></li>
+              <li><a href="/coffee-vending-machines/">Coffee vending machines</a></li>
+              <li><a href="/meal-vending-machines/">Meal vending machines</a></li>
+              <li><a href="/healthy-vending-machines/">Healthy vending machines</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details data-menu>
+            <summary>Industries <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <ul class="menu">
+              <li><a href="/apartment-building-vending-machines/">Apartment buildings</a></li>
+              <li><a href="/hotel-vending-machines/">Hotels &amp; hospitality</a></li>
+              <li><a href="/office-vending-machines/">Offices &amp; workplaces</a></li>
+              <li><a href="/hospital-vending-machines/">Hospitals &amp; healthcare</a></li>
+              <li><a href="/gym-vending-machines/">Gyms &amp; fitness centers</a></li>
+              <li><a href="/school-vending-machines/">Schools &amp; universities</a></li>
+              <li><a href="/workplace-vending-machines/">Warehouses &amp; industrial</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li class="nav-cta"><a class="btn btn--primary btn--small" href="/contact/">Get free placement</a></li>
+      </ul>
+      <button class="menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </nav>
+  <div class="mobile-menu hidden" id="mobile-menu">
+    <div class="container">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li class="sub"><a href="/combo-vending-machines/">Combo vending machines</a></li>
+        <li class="sub"><a href="/snack-vending-machines/">Snack vending machines</a></li>
+        <li class="sub"><a href="/drink-vending-machines/">Drink vending machines</a></li>
+        <li class="sub"><a href="/coffee-vending-machines/">Coffee vending machines</a></li>
+        <li class="sub"><a href="/meal-vending-machines/">Meal vending machines</a></li>
+        <li class="sub"><a href="/healthy-vending-machines/">Healthy vending machines</a></li>
+        <li class="sub"><a href="/apartment-building-vending-machines/">Apartment buildings</a></li>
+        <li class="sub"><a href="/hotel-vending-machines/">Hotels &amp; hospitality</a></li>
+        <li class="sub"><a href="/office-vending-machines/">Offices &amp; workplaces</a></li>
+        <li class="sub"><a href="/hospital-vending-machines/">Hospitals &amp; healthcare</a></li>
+        <li class="sub"><a href="/gym-vending-machines/">Gyms &amp; fitness centers</a></li>
+        <li class="sub"><a href="/school-vending-machines/">Schools &amp; universities</a></li>
+        <li class="sub"><a href="/workplace-vending-machines/">Warehouses &amp; industrial</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+      <p><a class="btn btn--primary" href="/contact/">Get free placement</a></p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+
+    <section class="section--s" style="padding-bottom:0">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">The State Snack Index</li></ol></nav>
+      </div>
     </section>
 
     <div class="snack-index">
@@ -493,29 +478,40 @@ else if(['signature','most','explore'].includes(h)) view=h;
 draw();
 </script>
 
-<!-- CTA Section -->
-    <section class="py-16 bg-primary">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Ready for Free Smart Vending Machine Placement?</h2>
-            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">Kande VendTech provides free vending machine installation, full-service management, and AI-powered smart vending for businesses across the Las Vegas valley. No cost, no hassle — just better vending.</p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="/contact/" class="bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-all">Request Free Placement</a>
-                <a href="tel:7252288822" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-primary transition-all">Call (725) 228-8822</a>
-            </div>
-        </div>
-    </section>
+  <section class="section close-band" data-close aria-labelledby="close-h">
+    <div class="container grid12">
+      <h2 id="close-h">Ready for free smart vending machine placement?</h2>
+      <div class="close-band__body">
+        <p class="lead">Kande VendTech provides free vending machine installation, full-service management, and AI-powered smart vending for businesses across the Las Vegas Valley.</p>
+        <div class="actions"><a class="btn btn--primary" href="/contact/">Get free placement</a><a class="btn" href="tel:7252288822">Call (725) 228-8822</a></div>
+        <p class="close-band__mail">Or email us at <a class="link" href="mailto:hello@kandevendtech.com">hello@kandevendtech.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
 
-    <footer class="bg-dark text-white py-12 border-t border-gray-700">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-4 gap-8">
-                <div><div class="mb-4"><img src="/images/logo-white.png" alt="Kande VendTech" class="h-auto w-full max-w-[196px]" width="400" height="228" loading="lazy" decoding="async"></div><p class="text-gray-400 text-sm">AI-powered smart vending solutions for Las Vegas businesses. Zero cost, full service.</p></div>
-                <div><h4 class="font-semibold mb-4">Quick Links</h4><ul class="space-y-2 text-gray-400 text-sm"><li><a href="/" class="hover:text-white transition-all">Home</a></li><li><a href="/services/" class="hover:text-white transition-all">Services</a></li><li><a href="/products/" class="hover:text-white transition-all">Products</a></li><li><a href="/about/" class="hover:text-white transition-all">About</a></li><li><a href="/contact/" class="hover:text-white transition-all">Contact</a></li><li><a href="/blog/" class="hover:text-white transition-all">Blog</a></li></ul></div>
-                <div><h4 class="font-semibold mb-4">Vending Solutions</h4><ul class="space-y-2 text-gray-400 text-sm"><li><a href="/snack-vending-machines/" class="hover:text-white transition-all">Snack Machines</a></li><li><a href="/drink-vending-machines/" class="hover:text-white transition-all">Drink Machines</a></li><li><a href="/coffee-vending-machines/" class="hover:text-white transition-all">Coffee Machines</a></li><li><a href="/combo-vending-machines/" class="hover:text-white transition-all">Combo Machines</a></li><li><a href="/healthy-vending-machines/" class="hover:text-white transition-all">Healthy Vending</a></li><li><a href="/meal-vending-machines/" class="hover:text-white transition-all">Meal Machines</a></li></ul></div>
-                <div><h4 class="font-semibold mb-4">Contact</h4><ul class="space-y-2 text-gray-400 text-sm"><li><a href="tel:7252288822" class="hover:text-white transition-all">(725) 228-8822</a></li><li><a href="mailto:hello@kandevendtech.com" class="hover:text-white transition-all">hello@kandevendtech.com</a></li><li>5725 S Valley View Blvd Suite 7</li><li>Las Vegas, NV 89118</li></ul></div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm"><p>&copy; 2026 Kande VendTech. All rights reserved.</p></div>
-        </div>
-    </footer>
+<div class="sticky-cta" data-sticky-cta hidden>
+  <a class="btn btn--small" href="tel:7252288822">Call</a>
+  <a class="btn btn--primary btn--small" href="/contact/">Get free placement</a>
+</div>
+
+<footer class="foot" aria-label="Site">
+  <div class="container">
+    <div class="foot__letter">
+      <img src="/images/logo-white.png" width="400" height="228" alt="Kande VendTech" class="foot__mark" loading="lazy">
+      <p class="foot__close">AI-powered smart vending solutions for Las Vegas. Zero cost, full service.</p>
+      <address class="foot__addr">Las Vegas and surrounding areas<br><a href="tel:7252288822">(725) 228-8822</a><br><a href="mailto:hello@kandevendtech.com">hello@kandevendtech.com</a></address>
+    </div>
+    <nav class="foot__links" aria-label="Footer">
+      <div><h2 class="foot__h">Quick links</h2><ul><li><a href="/">Home</a></li><li><a href="/services/">Services</a></li><li><a href="/products/">Products</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div><h2 class="foot__h">Vending machines</h2><ul><li><a href="/snack-vending-machines/">Snack machines</a></li><li><a href="/drink-vending-machines/">Drink machines</a></li><li><a href="/coffee-vending-machines/">Coffee machines</a></li><li><a href="/combo-vending-machines/">Combo machines</a></li><li><a href="/healthy-vending-machines/">Healthy vending</a></li><li><a href="/meal-vending-machines/">Meal machines</a></li></ul></div>
+      <div><h2 class="foot__h">Industries</h2><ul><li><a href="/office-vending-machines/">Office vending</a></li><li><a href="/hotel-vending-machines/">Hotel vending</a></li><li><a href="/apartment-building-vending-machines/">Apartment vending</a></li><li><a href="/hospital-vending-machines/">Hospital vending</a></li><li><a href="/school-vending-machines/">School vending</a></li><li><a href="/workplace-vending-machines/">Workplace vending</a></li><li><a href="/gym-vending-machines/">Gym vending</a></li></ul></div>
+    </nav>
+    <p class="foot__legal">© 2026 Kande VendTech. All rights reserved. <a href="/privacy-policy/">Privacy policy</a></p>
+  </div>
+</footer>
+
+<script src="/site.js" defer></script>
 
     <script>
         document.getElementById('mobile-menu-btn').addEventListener('click', function() { document.getElementById('mobile-menu').classList.toggle('hidden'); });
