@@ -358,3 +358,11 @@ a, button, summary, select { touch-action: manipulation; }
 @media (prefers-reduced-motion: reduce) {
   .site-head, .btn, .link, .menu-btn, .nav-links summary svg, .index a, .faq__list summary::after, .field input, .field select, .field textarea { transition: none; }
 }
+
+/* Footer: four link columns on wide screens */
+@media (min-width: 60.01rem) {
+  .foot__links { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+/* Anything that follows a section's heading block sits in the right-hand eight columns, like the tables do.
+   Zero specificity, so blocks that already set their own column keep it. Phones and tablets already stack. */
+:where(.grid12 > .machines__head) ~ * { grid-column: 5 / span 8; }

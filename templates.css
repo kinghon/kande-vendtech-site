@@ -196,3 +196,14 @@
   .stages--four, .post-list { grid-template-columns: minmax(0, 1fr); }
   .post-card--lead .post-card__title { font-size: var(--text-2xl); }
 }
+
+/* Tables and other blocks inside an article fill the article's single column */
+.prose > * { grid-column: 1 / -1; }
+.prose .sheet { width: 100%; }
+@media (max-width: 60rem) {
+  /* keep article tables as real tables on small screens, so each value keeps its column label */
+  .prose .sheet thead { display: table-header-group; }
+  .prose .sheet tbody tr { display: table-row; }
+  .prose .sheet thead th, .prose .sheet tbody th, .prose .sheet td { padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); vertical-align: top; white-space: normal; }
+  .prose .sheet tbody th { width: 30%; font-size: var(--text-md); }
+}
