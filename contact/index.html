@@ -104,28 +104,68 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </nav>
   <div class="mobile-menu hidden" id="mobile-menu">
     <div class="container">
+      <div class="mobile-menu__actions">
+        <a class="btn btn--small" href="tel:7252288822">Call</a>
+        <a class="btn btn--primary btn--small" href="/contact/">Get free placement</a>
+      </div>
       <ul>
         <li><a href="/">Home</a></li>
         <li><a href="/services/">Services</a></li>
-        <li class="sub"><a href="/combo-vending-machines/">Combo vending machines</a></li>
-        <li class="sub"><a href="/snack-vending-machines/">Snack vending machines</a></li>
-        <li class="sub"><a href="/drink-vending-machines/">Drink vending machines</a></li>
-        <li class="sub"><a href="/coffee-vending-machines/">Coffee vending machines</a></li>
-        <li class="sub"><a href="/meal-vending-machines/">Meal vending machines</a></li>
-        <li class="sub"><a href="/healthy-vending-machines/">Healthy vending machines</a></li>
-        <li class="sub"><a href="/apartment-building-vending-machines/">Apartment buildings</a></li>
-        <li class="sub"><a href="/hotel-vending-machines/">Hotels &amp; hospitality</a></li>
-        <li class="sub"><a href="/office-vending-machines/">Offices &amp; workplaces</a></li>
-        <li class="sub"><a href="/hospital-vending-machines/">Hospitals &amp; healthcare</a></li>
-        <li class="sub"><a href="/gym-vending-machines/">Gyms &amp; fitness centers</a></li>
-        <li class="sub"><a href="/school-vending-machines/">Schools &amp; universities</a></li>
-        <li class="sub"><a href="/workplace-vending-machines/">Warehouses &amp; industrial</a></li>
+        <li>
+          <details>
+            <summary>Vending machines</summary>
+            <ul>
+              <li><a href="/combo-vending-machines/">Combo vending machines</a></li>
+              <li><a href="/snack-vending-machines/">Snack vending machines</a></li>
+              <li><a href="/drink-vending-machines/">Drink vending machines</a></li>
+              <li><a href="/coffee-vending-machines/">Coffee vending machines</a></li>
+              <li><a href="/meal-vending-machines/">Meal vending machines</a></li>
+              <li><a href="/healthy-vending-machines/">Healthy vending machines</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Industries</summary>
+            <ul>
+              <li><a href="/apartment-building-vending-machines/">Apartment buildings</a></li>
+              <li><a href="/hotel-vending-machines/">Hotels &amp; hospitality</a></li>
+              <li><a href="/office-vending-machines/">Offices &amp; workplaces</a></li>
+              <li><a href="/hospital-vending-machines/">Hospitals &amp; healthcare</a></li>
+              <li><a href="/gym-vending-machines/">Gyms &amp; fitness centers</a></li>
+              <li><a href="/school-vending-machines/">Schools &amp; universities</a></li>
+              <li><a href="/workplace-vending-machines/">Warehouses &amp; industrial</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Service areas</summary>
+            <ul>
+              <li><a href="/">Las Vegas</a></li>
+              <li><a href="/southern-california-vending-machines/">Southern California</a></li>
+              <li><a href="/ontario-ca-vending-machines/">Ontario, CA</a></li>
+              <li><a href="/fontana-ca-vending-machines/">Fontana, CA</a></li>
+              <li><a href="/rialto-ca-vending-machines/">Rialto, CA</a></li>
+            </ul>
+          </details>
+        </li>
         <li><a href="/about/">About</a></li>
         <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact/">Contact</a></li>
       </ul>
-      <p><a class="btn btn--primary" href="/contact/">Get free placement</a></p>
     </div>
   </div>
+  <script>
+  // Mobile menu: the button reads "Close" while the menu is open, and Escape closes it
+  (() => {
+    const btn = document.getElementById('mobile-menu-btn'), menu = document.getElementById('mobile-menu');
+    if (!btn || !menu) return;
+    const sync = () => { const open = !menu.classList.contains('hidden'); btn.textContent = open ? 'Close' : 'Menu'; btn.setAttribute('aria-expanded', String(open)); };
+    new MutationObserver(sync).observe(menu, { attributes: true, attributeFilter: ['class'] });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.classList.contains('hidden')) { menu.classList.add('hidden'); btn.focus(); } });
+  })();
+  </script>
 </header>
 
 <main id="main">

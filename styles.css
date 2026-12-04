@@ -366,3 +366,18 @@ a, button, summary, select { touch-action: manipulation; }
 /* Anything that follows a section's heading block sits in the right-hand eight columns, like the tables do.
    Zero specificity, so blocks that already set their own column keep it. Phones and tablets already stack. */
 :where(.grid12 > .machines__head) ~ * { grid-column: 5 / span 8; }
+
+/* Mobile menu: call and quote first, then links grouped into sections that open on tap */
+.mobile-menu__actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xs); padding: var(--space-md) 0; }
+.mobile-menu__actions .btn { width: 100%; }
+.mobile-menu details > ul { padding: 0 0 var(--space-xs); }
+.mobile-menu details a { padding-left: var(--space-md); color: var(--color-ink-2); }
+.mobile-menu summary { display: flex; justify-content: space-between; align-items: center; min-height: 48px; border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-ink); cursor: pointer; list-style: none; }
+.mobile-menu summary::-webkit-details-marker { display: none; }
+.mobile-menu summary::after { content: "+"; flex-shrink: 0; padding-right: var(--space-2xs); font: var(--display-weight) var(--text-xl)/1 var(--font-display); transition: transform var(--dur-short) var(--ease-out); }
+.mobile-menu details[open] > summary::after { transform: rotate(45deg); }
+@media (hover: hover) { .mobile-menu summary:hover { background: var(--color-paper-2); } }
+.mobile-menu summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+@media (prefers-reduced-motion: reduce) { .mobile-menu summary::after { transition: none; } }
+/* hide the sticky call bar while the menu is open, so it does not cover the menu */
+body:has(#mobile-menu:not(.hidden)) .sticky-cta { display: none; }
