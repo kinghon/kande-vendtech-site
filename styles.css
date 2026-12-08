@@ -381,3 +381,14 @@ a, button, summary, select { touch-action: manipulation; }
 @media (prefers-reduced-motion: reduce) { .mobile-menu summary::after { transition: none; } }
 /* hide the sticky call bar while the menu is open, so it does not cover the menu */
 body:has(#mobile-menu:not(.hidden)) .sticky-cta { display: none; }
+
+/* Chef meals: one photo, then the rest of the menu as a list (replaces the nine photo cards) */
+.meals__menu { margin-top: var(--space-3xl); align-items: start; }
+.meals__photo { grid-column: 1 / span 5; display: block; width: 100%; max-width: 24rem; height: auto; border-radius: var(--radius-card); background: var(--color-paper); }
+.meals__more { grid-column: 7 / span 6; }
+.meals__more h3 { max-width: none; font-size: var(--text-xl); color: var(--color-paper); }
+.meals__list { margin: var(--space-md) 0 0; padding: 0; list-style: none; border-top: var(--rule-bar) solid color-mix(in oklab, var(--color-paper) 60%, var(--color-ink)); }
+.meals__list li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-paper) 25%, var(--color-ink)); color: var(--color-paper); }
+.meals__note { display: block; font-size: var(--text-sm); color: color-mix(in oklab, var(--color-paper) 78%, var(--color-ink)); }
+.meals__kcal { flex-shrink: 0; white-space: nowrap; font-variant-numeric: tabular-nums; color: color-mix(in oklab, var(--color-paper) 78%, var(--color-ink)); }
+@media (max-width: 60rem) { .meals__menu { margin-top: var(--space-xl); row-gap: var(--space-xl); } }
