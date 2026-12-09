@@ -207,3 +207,10 @@
   .prose .sheet thead th, .prose .sheet tbody th, .prose .sheet td { padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); vertical-align: top; white-space: normal; }
   .prose .sheet tbody th { width: 30%; font-size: var(--text-md); }
 }
+
+/* Coffee pages, 9 Dec 2026: two-column list and a row of photos */
+.handled--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.handled--two p { max-width: 58ch; }
+.pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--gap-columns); margin: var(--space-2xl) 0 0; padding: 0; list-style: none; }
+.pics img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-card); outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
+@media (max-width: 60rem) { .handled--two { grid-template-columns: minmax(0, 1fr); } }
