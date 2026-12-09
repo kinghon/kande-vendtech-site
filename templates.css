@@ -214,3 +214,6 @@
 .pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--gap-columns); margin: var(--space-2xl) 0 0; padding: 0; list-style: none; }
 .pics img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-card); outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
 @media (max-width: 60rem) { .handled--two { grid-template-columns: minmax(0, 1fr); } }
+
+/* Services menu, 9 Dec 2026: jump links land below the sticky header */
+#vending { scroll-margin-top: 6rem; }
