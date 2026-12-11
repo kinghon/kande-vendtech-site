@@ -63,7 +63,7 @@
 
 /* ---------- closing call to action ---------- */
 .close-band { background: var(--color-paper-2); border-top: var(--rule-bar) solid var(--color-rule-2); }
-.close-band .grid12 { align-items: end; row-gap: var(--space-xl); }
+.close-band .grid12 { align-items: center; row-gap: var(--space-xl); }
 .close-band h2 { grid-column: 1 / span 7; }
 .close-band__body { grid-column: 8 / span 5; display: grid; gap: var(--space-lg); }
 .close-band__body .lead { max-width: 46ch; }

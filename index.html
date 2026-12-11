@@ -277,7 +277,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <figure class="where__fig">
         <div class="photo photo--tall" data-slot="locations" data-alt="A Kande machine wall installed in a client's hotel lobby">
-          <img src="images/hotel-lobby-1200.webp" width="1200" height="1600" alt="Four glass-front smart coolers in a hotel lobby with marble floors" loading="lazy">
+          <img src="images/hotel-lobby-1200.webp" srcset="images/hotel-lobby-400.webp 400w, images/hotel-lobby-800.webp 800w, images/hotel-lobby-1200.webp 1200w" sizes="(min-width: 60rem) 37vw, 100vw" width="1200" height="1600" alt="Four glass-front smart coolers in a hotel lobby with marble floors" loading="lazy">
         </div>
         <figcaption class="label" data-where-cap>Hotel &amp; lounge vending machines</figcaption>
       </figure>
@@ -293,21 +293,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <ul class="food">
         <li>
           <div class="photo photo--sq" data-slot="food-1" data-alt="Sandwiches or wraps from a Kande machine">
-            <img src="images/sandwich-800.webp" width="800" height="800" alt="" loading="lazy" sizes="(min-width: 60rem) 30vw, 100vw">
+            <img src="images/sandwich-800.webp" srcset="images/sandwich-400.webp 400w, images/sandwich-800.webp 800w" width="800" height="800" alt="" loading="lazy" sizes="(min-width: 60rem) 30vw, 100vw">
           </div>
           <h3>Gourmet sandwiches &amp; wraps</h3>
           <p>Made with quality ingredients. Most popular.</p>
         </li>
         <li>
           <div class="photo photo--sq" data-slot="food-2" data-alt="A ready-to-eat meal from a Kande machine">
-            <img src="images/ramen2-800.webp" width="800" height="800" alt="" loading="lazy" sizes="(min-width: 60rem) 30vw, 100vw">
+            <img src="images/ramen2-800.webp" srcset="images/ramen2-400.webp 400w, images/ramen2-800.webp 800w" width="800" height="800" alt="" loading="lazy" sizes="(min-width: 60rem) 30vw, 100vw">
           </div>
           <h3>Ready to eat meals</h3>
           <p>Ramen, soups &amp; entrees.</p>
         </li>
         <li>
           <div class="photo photo--sq" data-slot="food-3" data-alt="Baked treats from a Kande machine">
-            <img src="images/cookies1-800.webp" width="800" height="800" alt="" loading="lazy" sizes="(min-width: 60rem) 30vw, 100vw">
+            <img src="images/cookies1-800.webp" srcset="images/cookies1-400.webp 400w, images/cookies1-800.webp 800w" width="800" height="800" alt="" loading="lazy" sizes="(min-width: 60rem) 30vw, 100vw">
           </div>
           <h3>Baked treats</h3>
           <p>Cookies &amp; pastries.</p>
@@ -492,7 +492,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="foot__letter">
       <img src="images/logo-white.png" width="400" height="228" alt="Kande VendTech" class="foot__mark" loading="lazy">
       <p class="foot__close">AI-powered smart vending solutions for Las Vegas. Zero cost, full service.</p>
-      <address class="foot__addr">Las Vegas and surrounding areas<br><a href="tel:7252288822">(725) 228-8822</a><br><a href="mailto:hello@kandevendtech.com">hello@kandevendtech.com</a></address>
+      <address class="foot__addr"><span class="foot__cta">Talk to the Kande team</span>Las Vegas and surrounding areas<br><a href="tel:7252288822">(725) 228-8822</a><br><a href="mailto:hello@kandevendtech.com">hello@kandevendtech.com</a></address>
     </div>
     <nav class="foot__links" aria-label="Footer">
       <div><h2 class="foot__h">Quick links</h2><ul><li><a href="/">Home</a></li><li><a href="/services/">Services</a></li><li><a href="/micro-markets/">Micro markets</a></li><li><a href="/office-pantry-service/">Office pantry</a></li><li><a href="/products/">Products</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
@@ -546,7 +546,7 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
     const slot = document.querySelector('[data-slot="locations"]'), cap = document.querySelector('[data-where-cap]');
     if (!slot) return;
     document.querySelectorAll('[data-photo]').forEach((a) => {
-      const show = () => { const img = slot.querySelector('img'); if (!img || img.getAttribute('src') === a.dataset.photo) return; img.src = a.dataset.photo; img.alt = a.dataset.photoAlt; cap.textContent = a.querySelector('.index__name').textContent; };
+      const show = () => { const img = slot.querySelector('img'); if (!img || img.getAttribute('src') === a.dataset.photo) return; img.removeAttribute('srcset'); img.src = a.dataset.photo; img.alt = a.dataset.photoAlt; cap.textContent = a.querySelector('.index__name').textContent; };
       a.addEventListener('pointerenter', show); a.addEventListener('focus', show);
     });
   })();

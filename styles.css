@@ -277,6 +277,7 @@ h2 { font-size: var(--text-section); }
 .foot__mark { width: 160px; height: auto; grid-column: 1 / -1; }
 .foot__close { font: var(--display-weight) var(--text-section)/1 var(--font-display); text-transform: uppercase; max-width: 22ch; }
 .foot__addr { font-style: normal; line-height: 1.7; color: color-mix(in oklab, var(--color-paper) 82%, var(--color-ink)); }
+.foot__cta { display: block; font: var(--display-weight) var(--text-lg)/1.2 var(--font-display); text-transform: uppercase; color: var(--color-accent); margin-bottom: var(--space-xs); }
 .foot__links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); padding-block: var(--space-xl); }
 .foot__h { font: 500 var(--text-sm)/1.4 var(--font-body); text-transform: none; letter-spacing: 0; color: color-mix(in oklab, var(--color-paper) 70%, var(--color-ink)); margin-bottom: var(--space-sm); }
 .foot__links ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); }
