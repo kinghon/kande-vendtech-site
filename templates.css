@@ -219,5 +219,6 @@
 #vending { scroll-margin-top: 6rem; }
 
 /* Services page, 9 Dec 2026: photo beside a section heading */
+.head-split:has(> .head-fig) { align-items: center; }
 .head-fig { margin: 0; }
 .head-fig img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
